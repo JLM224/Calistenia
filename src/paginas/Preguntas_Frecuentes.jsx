@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { FaPlus, FaMinus } from "react-icons/fa6";
-import "../estilos/preguntas_Frecuentes.css";
+import "../estilos/Preguntas_Frecuentes.css";
 import { cambiarTituloPagina } from "../funcionesAuxiliares/cambiarTituloPagina"
 import { useEffect } from "react"
 

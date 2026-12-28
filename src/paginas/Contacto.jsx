@@ -4,7 +4,7 @@ import {
   FaInstagram,
   FaLocationDot
 } from "react-icons/fa6";
-import "../estilos/contacto.css";
+import "../estilos/Contacto.css";
 import { useEffect } from "react"
 
 const Contacto = () => {
