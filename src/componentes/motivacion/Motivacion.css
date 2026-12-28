@@ -1,0 +1,140 @@
+.seccionMotivacion {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 550px;
+  padding: 100px 8%;
+  overflow: hidden;
+  background-color: #101010;
+}
+
+/* Imagen de fondo */
+
+.fondoMotivacion {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(
+      rgba(0, 0, 0, 0.78),
+      rgba(0, 0, 0, 0.82)
+    ),
+    url("/imagenes/motivacion.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transform: scale(1.02);
+}
+
+/* Contenido */
+
+.contenidoMotivacion {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 900px;
+  text-align: center;
+}
+
+.contenidoMotivacion > span {
+  display: inline-block;
+  margin-bottom: 25px;
+  color: #FF7900;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.contenidoMotivacion h2 {
+  margin-bottom: 25px;
+  color: #FFFFFF;
+  font-size: clamp(34px, 5vw, 58px);
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: 1px;
+}
+
+.contenidoMotivacion h2 span {
+  color: #FF7900;
+}
+
+.contenidoMotivacion p {
+  max-width: 650px;
+  margin: 0 auto 35px;
+  color: #D0D0D0;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Botón */
+
+.botonMotivacion {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 16px 32px;
+  background-color: #FF7900;
+  color: #FFFFFF;
+  border: 2px solid #FF7900;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.botonMotivacion span {
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+
+.botonMotivacion:hover {
+  background-color: transparent;
+  color: #FF7900;
+}
+
+.botonMotivacion:hover span {
+  transform: translateX(5px);
+}
+
+/* Tablet */
+
+@media (max-width: 850px) {
+  .seccionMotivacion {
+    min-height: 500px;
+    padding: 85px 6%;
+  }
+
+  .contenidoMotivacion h2 {
+    font-size: clamp(32px, 6vw, 48px);
+  }
+}
+
+/* Celulares */
+
+@media (max-width: 550px) {
+  .seccionMotivacion {
+    min-height: 480px;
+    padding: 75px 7%;
+  }
+
+  .contenidoMotivacion > span {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .contenidoMotivacion h2 {
+    font-size: 32px;
+  }
+
+  .contenidoMotivacion p {
+    font-size: 14px;
+  }
+
+  .botonMotivacion {
+    padding: 14px 25px;
+    font-size: 12px;
+  }
+}

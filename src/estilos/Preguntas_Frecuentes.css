@@ -1,0 +1,262 @@
+.seccionPreguntas {
+  padding: 100px 8%;
+  background-color: #101010;
+  min-height: 80vh;
+}
+
+.encabezadoPreguntas {
+  max-width: 800px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.encabezadoPreguntas > span {
+  display: block;
+  margin-bottom: 18px;
+  color: #FF7900;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.encabezadoPreguntas h1 {
+  margin-bottom: 20px;
+  color: #FFFFFF;
+  font-size: clamp(36px, 5vw, 55px);
+  font-weight: 900;
+}
+
+.encabezadoPreguntas h1 span {
+  color: #FF7900;
+}
+
+.encabezadoPreguntas p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #BDBDBD;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.contenedorPreguntas {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.listaPreguntas {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tarjetaPregunta {
+  overflow: hidden;
+  background-color: #1B1B1B;
+  border: 1px solid #303030;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.tarjetaPregunta:hover,
+.tarjetaPregunta.activa {
+  border-color: #FF7900;
+}
+
+.botonPregunta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+  padding: 23px 25px;
+  background-color: transparent;
+  border: none;
+  color: #FFFFFF;
+  text-align: left;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.botonPregunta span {
+  line-height: 1.5;
+}
+
+.iconoPregunta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  background-color: #252525;
+  border-radius: 4px;
+  color: #FF7900;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+
+.tarjetaPregunta.activa .iconoPregunta {
+  background-color: #FF7900;
+  color: #FFFFFF;
+}
+
+.respuestaPregunta {
+  padding: 0 25px 23px;
+}
+
+.respuestaPregunta[hidden] {
+  display: none;
+}
+
+.respuestaPregunta.visible {
+  animation: aparecerRespuesta 0.3s ease;
+}
+
+.respuestaPregunta p {
+  padding-top: 5px;
+  color: #BDBDBD;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+@keyframes aparecerRespuesta {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cierrePreguntas {
+  max-width: 850px;
+  margin: 100px auto 0;
+  padding: 55px 35px;
+  background-color: #1B1B1B;
+  border: 1px solid #303030;
+  border-left: 4px solid #FF7900;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.cierrePreguntas > span {
+  display: block;
+  margin-bottom: 15px;
+  color: #FF7900;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.cierrePreguntas h2 {
+  margin-bottom: 18px;
+  color: #FFFFFF;
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 900;
+}
+
+.cierrePreguntas h2 span {
+  color: #FF7900;
+}
+
+.cierrePreguntas p {
+  max-width: 550px;
+  margin: 0 auto 30px;
+  color: #BDBDBD;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.botonPreguntas {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 15px 30px;
+  background-color: #FF7900;
+  border: 2px solid #FF7900;
+  border-radius: 4px;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.botonPreguntas span {
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+
+.botonPreguntas:hover {
+  background-color: transparent;
+  color: #FF7900;
+}
+
+.botonPreguntas:hover span {
+  transform: translateX(5px);
+}
+
+@media (max-width: 900px) {
+  .seccionPreguntas {
+    padding: 80px 6%;
+  }
+
+  .cierrePreguntas {
+    margin-top: 75px;
+  }
+}
+
+@media (max-width: 550px) {
+  .seccionPreguntas {
+    padding: 65px 6%;
+  }
+
+  .encabezadoPreguntas {
+    margin-bottom: 45px;
+  }
+
+  .encabezadoPreguntas h1 {
+    font-size: 34px;
+  }
+
+  .encabezadoPreguntas p {
+    font-size: 14px;
+  }
+
+  .botonPregunta {
+    padding: 18px 15px;
+    font-size: 14px;
+  }
+
+  .iconoPregunta {
+    width: 28px;
+    height: 28px;
+  }
+
+  .respuestaPregunta {
+    padding: 0 15px 18px;
+  }
+
+  .respuestaPregunta p {
+    font-size: 13px;
+  }
+
+  .cierrePreguntas {
+    margin-top: 60px;
+    padding: 40px 20px;
+  }
+
+  .cierrePreguntas h2 {
+    font-size: 28px;
+  }
+
+  .cierrePreguntas p {
+    font-size: 13px;
+  }
+}

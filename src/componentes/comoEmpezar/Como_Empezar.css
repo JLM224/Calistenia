@@ -1,0 +1,172 @@
+.seccionComoEmpezar {
+  width: 100%;
+  padding: 110px 8%;
+  background-color: #171717;
+}
+
+.contenedorComoEmpezar {
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+.encabezadoComoEmpezar {
+  max-width: 750px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.encabezadoComoEmpezar > span {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #FF7900;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.encabezadoComoEmpezar h2 {
+  color: #FFFFFF;
+  margin-bottom: 20px;
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.encabezadoComoEmpezar h2 span {
+  color: #FF7900;
+}
+
+.encabezadoComoEmpezar p {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #BDBDBD;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.pasosComoEmpezar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.tarjetaPaso {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 290px;
+  padding: 30px 24px;
+  overflow: hidden;
+  background-color: #202020;
+  border: 1px solid #303030;
+  border-radius: 5px;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.tarjetaPaso:hover {
+  transform: translateY(-8px);
+  border-color: #FF7900;
+}
+
+.numeroPaso {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  color: rgba(255, 121, 0, 0.13);
+  font-size: 55px;
+  font-weight: 900;
+}
+
+.iconoPaso {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  margin-bottom: 25px;
+  color: #FF7900;
+  background-color: rgba(255, 121, 0, 0.12);
+  border-radius: 5px;
+  font-size: 23px;
+}
+
+.tarjetaPaso h3 {
+  margin-bottom: 14px;
+  color: #F5F5F5;
+  font-size: 15px;
+  font-weight: 900;
+  line-height: 1.4;
+}
+
+.tarjetaPaso p {
+  color: #BDBDBD;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.lineaPaso {
+  width: 35px;
+  height: 3px;
+  margin-top: auto;
+  background-color: #FF7900;
+  transition: width 0.3s ease;
+}
+
+.tarjetaPaso:hover .lineaPaso {
+  width: 65px;
+}
+
+.mensajeComoEmpezar {
+  margin-top: 45px;
+  padding: 25px;
+  text-align: center;
+  border: 1px solid #303030;
+  border-left: 3px solid #FF7900;
+  background-color: #202020;
+}
+
+.mensajeComoEmpezar p {
+  color: #F5F5F5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  line-height: 1.8;
+}
+
+/* TABLET */
+@media (max-width: 1000px) {
+  .pasosComoEmpezar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+  .seccionComoEmpezar {
+    padding: 75px 6%;
+  }
+
+  .encabezadoComoEmpezar {
+    margin-bottom: 40px;
+  }
+
+  .pasosComoEmpezar {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .tarjetaPaso {
+    min-height: 240px;
+    padding: 27px 23px;
+  }
+
+  .mensajeComoEmpezar {
+    margin-top: 30px;
+    padding: 20px 15px;
+  }
+
+  .mensajeComoEmpezar p {
+    font-size: 10px;
+  }
+}

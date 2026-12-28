@@ -1,0 +1,287 @@
+.seccionContacto {
+  padding: 100px 8%;
+  background-color: #101010;
+  min-height: 80vh;
+}
+
+.encabezadoContacto {
+  max-width: 750px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.encabezadoContacto > span {
+  display: block;
+  margin-bottom: 18px;
+  color: #FF7900;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.encabezadoContacto h1 {
+  margin-bottom: 20px;
+  color: #FFFFFF;
+  font-size: clamp(36px, 5vw, 55px);
+  font-weight: 900;
+}
+
+.encabezadoContacto h1 span {
+  color: #FF7900;
+}
+
+.encabezadoContacto p {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #BDBDBD;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.contenedorContacto {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 60px;
+  max-width: 1150px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+.informacionContacto {
+  padding-top: 15px;
+}
+
+.informacionContacto h2 {
+  margin-bottom: 20px;
+  color: #FFFFFF;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.informacionContacto > p {
+  margin-bottom: 30px;
+  color: #BDBDBD;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.enlacesContacto {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.datoContacto {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.enlaceContacto {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.enlaceContacto:hover {
+  background-color: #1B1B1B;
+  border-color: #FF7900;
+  transform: translateX(6px);
+}
+
+.iconoContacto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 55px;
+  height: 55px;
+  background-color: #202020;
+  border: 1px solid #333333;
+  border-radius: 5px;
+  color: #FF7900;
+  font-size: 21px;
+  transition: all 0.3s ease;
+}
+
+.enlaceContacto:hover .iconoContacto {
+  background-color: #FF7900;
+  color: #FFFFFF;
+  border-color: #FF7900;
+}
+
+.enlaceContacto h3 {
+  margin-bottom: 7px;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.enlaceContacto p {
+  color: #BDBDBD;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.enlaceContacto:hover p {
+  color: #FFFFFF;
+}
+
+.formularioContacto {
+  padding: 40px;
+  background-color: #1B1B1B;
+  border: 1px solid #303030;
+  border-radius: 8px;
+}
+
+.formularioContacto h2 {
+  margin-bottom: 30px;
+  color: #FFFFFF;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.grupoFormulario {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.grupoFormulario label {
+  color: #F5F5F5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.grupoFormulario input,
+.grupoFormulario textarea,
+.grupoFormulario select {
+  width: 100%;
+  padding: 15px;
+  background-color: #252525;
+  border: 1px solid #383838;
+  border-radius: 4px;
+  outline: none;
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.3s ease;
+}
+
+.grupoFormulario input:focus,
+.grupoFormulario textarea:focus,
+.grupoFormulario select:focus {
+  border-color: #FF7900;
+}
+
+.grupoFormulario input::placeholder,
+.grupoFormulario textarea::placeholder {
+  color: #858585;
+}
+
+.grupoFormulario textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.grupoFormulario select {
+  cursor: pointer;
+}
+
+.grupoFormulario select option {
+  background-color: #252525;
+  color: #FFFFFF;
+}
+
+.botonContacto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  width: 100%;
+  padding: 16px;
+  background-color: #FF7900;
+  border: 2px solid #FF7900;
+  border-radius: 4px;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.botonContacto span {
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+
+.botonContacto:hover {
+  background-color: transparent;
+  color: #FF7900;
+}
+
+.botonContacto:hover span {
+  transform: translateX(5px);
+}
+
+@media (max-width: 900px) {
+  .seccionContacto {
+    padding: 80px 6%;
+  }
+
+  .contenedorContacto {
+    grid-template-columns: 1fr;
+    gap: 45px;
+    max-width: 650px;
+  }
+
+  .informacionContacto {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 550px) {
+  .seccionContacto {
+    padding: 65px 6%;
+  }
+
+  .encabezadoContacto {
+    margin-bottom: 45px;
+  }
+
+  .encabezadoContacto h1 {
+    font-size: 34px;
+  }
+
+  .encabezadoContacto p {
+    font-size: 14px;
+  }
+
+  .informacionContacto h2 {
+    font-size: 25px;
+  }
+
+  .formularioContacto {
+    padding: 25px 20px;
+  }
+
+  .formularioContacto h2 {
+    font-size: 20px;
+  }
+
+  .datoContacto {
+    gap: 15px;
+  }
+
+  .iconoContacto {
+    width: 48px;
+    height: 48px;
+  }
+}
