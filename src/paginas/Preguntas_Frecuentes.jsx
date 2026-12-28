@@ -2,12 +2,12 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { FaPlus, FaMinus } from "react-icons/fa6";
 import "../estilos/Preguntas_Frecuentes.css";
-import { cambiarTituloPagina } from "../funcionesAuxiliares/cambiarTituloPagina"
+import { CambiarTituloPagina } from "../funcionesAuxiliares/CambiarTituloPagina"
 import { useEffect } from "react"
 
 const Preguntas_Frecuentes = () => {
   useEffect(() => {
-        cambiarTituloPagina("Preguntas Frecuentes");
+        CambiarTituloPagina("Preguntas Frecuentes");
     }, [])
   const [preguntasAbiertas, setPreguntasAbiertas] = useState([]);
 

@@ -4,12 +4,12 @@ import Beneficios from "../componentes/beneficios/Beneficios";
 import Ejercicios from "../componentes/ejercicios/Ejercicios";
 import Como_Empezar from "../componentes/comoEmpezar/Como_Empezar";
 import Motivacion from "../componentes/motivacion/Motivacion";
-import { cambiarTituloPagina } from "../funcionesAuxiliares/cambiarTituloPagina"
+import { CambiarTituloPagina } from "../funcionesAuxiliares/CambiarTituloPagina"
 import { useEffect } from "react"
 
 const Pagina_Principal = () => {
   useEffect(() => {
-        cambiarTituloPagina("Pagina Principal");
+        CambiarTituloPagina("Pagina Principal");
     }, [])
   return (
     <div>

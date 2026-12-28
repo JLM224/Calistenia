@@ -1,4 +1,4 @@
-import { cambiarTituloPagina } from "../funcionesAuxiliares/cambiarTituloPagina"
+import { CambiarTituloPagina } from "../funcionesAuxiliares/CambiarTituloPagina"
 import {
   FaWhatsapp,
   FaInstagram,
@@ -9,7 +9,7 @@ import { useEffect } from "react"
 
 const Contacto = () => {
   useEffect(() => {
-        cambiarTituloPagina("Contacto");
+        CambiarTituloPagina("Contacto");
     }, [])
   const telefonoEntrenador = "+5493412812611";
 
